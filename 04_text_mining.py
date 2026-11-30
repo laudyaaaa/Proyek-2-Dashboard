@@ -1,6 +1,4 @@
 """Tahap 4 - Analisis teks judul berita, dikerjakan di PostgreSQL.
-Jalankan: python 04_text_mining.py   (setelah 02_load.py)
-
 Urutan:
   1. daftar stopword (teks.py)        -> tabel stopword
   2. tokenisasi judul dengan SQL       -> tabel kata_berita (dipakai dashboard)
@@ -9,7 +7,6 @@ Urutan:
   3. ringkasan dengan SQL              -> tabel kata_frekuensi, bigram_frekuensi,
                                           kata_khas_kategori, tren_kata_bulanan
   4. ekspor                            -> folder hasil/ (CSV tiap tabel + word cloud PNG)
-Python hanya mengirim perintah SQL dan menyimpan hasilnya; semua hitungan ada di kueri.py.
 """
 import sys
 from pathlib import Path
