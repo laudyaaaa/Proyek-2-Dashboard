@@ -1,5 +1,4 @@
 """Tahap 1-3 - Memuat data mentah ke PostgreSQL, lalu cleaning dan pengisian tabel dengan SQL.
-Jalankan: python 02_load.py   (setelah file .env siap)
 
 Python di sini hanya mengantar file hasil scraping ke tabel staging (stg_mentah), apa adanya.
 Semua pengolahan dikerjakan PostgreSQL:
