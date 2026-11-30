@@ -1,7 +1,5 @@
 -- ============================================================
 -- 03_analisis.sql | Query analisis berita Kominfo Jatim
--- Jalankan satu per satu di pgAdmin: blok teks dengan mouse,
--- lalu tekan F5 (hanya teks yang diblok yang dijalankan).
 -- ============================================================
 
 -- 0. View gabungan v_berita -----------------------------------
